@@ -1,4 +1,4 @@
-Title: jank joins the Clojure namespace as ClojureNative
+Title: jank is being renamed to ClojureNative
 Date: Dec 11, 2026
 Author: Jeaye Wilkerson
 Author-Url: https://github.com/jeaye
@@ -15,23 +15,23 @@ happen prior to the beta release.
 At Clojure Conj 2026, Rich Hickey approached me and offered the Clojure name to
 jank. This was an incredible honor. We discussed names like ClojureC++,
 ClojureCPP, and similar. Rich conveyed that the Clojure community is better
-united under the Clojure name. On top of
+united under the Clojure name. Combined with
 [my talk](https://www.youtube.com/watch?v=tHgApFhevrQ&pp=ugUEEgJlbg%3D%3D)
-being very well received, this offer was a boon.
+being very well received, this year's Conj couldn't have been much better.
 
-After the Conj, I chewed on the idea for several weeks and weighed the different
-options. Naturally, changing jank's name is going to be a large endeavor.
-However, if it's going to be done, the best time to do it is ASAP, especially if
-we can do it prior to the upcoming beta release. After exploring the existing
-landscape of Scala Native and Kotlin Native, I proposed ClojureNative to Rich
-and he accepted.
+After the Conj, I chewed on the idea of renaming jank for several weeks and
+weighed the different options. Naturally, changing jank's name is going to be a
+large endeavor. However, if it's going to be done, the best time to do it is
+ASAP, especially if we can do it prior to the upcoming beta release. After
+exploring the existing landscape of Scala Native and Kotlin Native, I proposed
+ClojureNative to Rich and he accepted.
 
-You could say it's as simple as that, but really the process started four years
-ago (in 2022) when I started building jank as a proper Clojure dialect. Over the
-past four years of publishing blog posts, building a community, developing in
-the open, and giving talks, I've built up both the jank brand and enough rapport
-to be trusted with the Clojure name. One thing I've learned with jank is that
-successful open source projects are more of a people problem than a tech
+You could say it's as simple as that, but really, the process started four years
+ago (in 2022) when we started building jank as a proper Clojure dialect. Over
+the past four years of publishing blog posts, building a community, developing
+in the open, and giving talks, we've built up both the jank brand and enough
+rapport to be trusted with the Clojure name. One thing I've learned with jank is
+that successful open source projects are more of a people problem than a tech
 problem. This is even more the case now that people are completely automating
 the tech side of things with LLMs.
 
@@ -54,10 +54,10 @@ will maintain support for the `jank` binary as a wrapper, `.jank` file
 extensions, and `:jank` reader conditionals for a while, to aid people in
 transitioning. Ultimately, these will be removed.
 
-# What this means for jank
+# The future of jank
 The jank project has more momentum and interest now than it has ever had. This
-name change brings us closer to Clojure, hopefully strengthens trust in the
-brand, and demonstrates that I mean for jank to be a top-notch Clojure dialect.
+name change brings us closer to Clojure, strengthens trust in the brand, and
+demonstrates that I mean for jank to be a top-notch Clojure dialect.
 
 Now, I need to undo 11 years of saying and typing jank, so please forgive me if
 I continue to mess this up for a while.
