@@ -26,14 +26,15 @@ ASAP, especially if we can do it prior to the upcoming beta release. After
 exploring the existing landscape of Scala Native and Kotlin Native, I proposed
 ClojureNative to Rich and he accepted.
 
-You could say it's as simple as that, but really, the process started four years
-ago (in 2022) when we started building jank as a proper Clojure dialect. Over
-the past four years of publishing blog posts, building a community, developing
-in the open, and giving talks, we've built up both the jank brand and enough
-rapport to be trusted with the Clojure name. One thing I've learned with jank is
-that successful open source projects are more of a people problem than a tech
-problem. This is even more the case now that people are completely automating
-the tech side of things with LLMs.
+It's been a long journey since jank transitioned into being a Clojure dialect in 2022.
+Over the past four years, we've developed entirely in the open, built a
+growing community, published dozens of blog posts, given several talks,
+and shared hours and hours of collaboration on [Twitch streams](https://www.twitch.tv/jeayewilkerson).
+I've mentored four different developers along the way, growing their C++ and
+compiler hacking skills. One thing I've learned with jank is that successful
+open source projects are more of a people problem than a tech problem. This is
+even more the case now that people are completely automating the tech side of
+things with LLMs.
 
 # The migration path
 I have an [open ticket](https://github.com/jank-lang/jank/issues/1032)
