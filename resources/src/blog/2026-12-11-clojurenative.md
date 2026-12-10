@@ -1,0 +1,89 @@
+Title: jank joins the Clojure namespace as ClojureNative
+Date: Dec 11, 2026
+Author: Jeaye Wilkerson
+Author-Url: https://github.com/jeaye
+Description: We now have an official native Clojure dialect!
+Draft: true
+
+Hello everyone and happy holiday season! Today, I'm sharing some very exciting
+news that really warms me up and makes my tail wag.
+**jank is being renamed to ClojureNative!** I'll be talking more about the
+migration path later in this post, but the process will span some weeks and will
+happen prior to the beta release.
+
+# How did this happen?
+At Clojure Conj 2026, Rich Hickey approached me and offered the Clojure name to
+jank. This was an incredible honor. We discussed names like ClojureC++,
+ClojureCPP, and similar. Rich conveyed that the Clojure community is better
+united under the Clojure name. On top of
+[my talk](https://www.youtube.com/watch?v=tHgApFhevrQ&pp=ugUEEgJlbg%3D%3D)
+being very well received, this offer was a boon.
+
+After the Conj, I chewed on the idea for several weeks and weighed the different
+options. Naturally, changing jank's name is going to be a large endeavor.
+However, if it's going to be done, the best time to do it is ASAP, especially if
+we can do it prior to the upcoming beta release. After exploring the existing
+landscape of Scala Native and Kotlin Native, I proposed ClojureNative to Rich
+and he accepted.
+
+You could say it's as simple as that, but really the process started four years
+ago (in 2022) when I started building jank as a proper Clojure dialect. Over the
+past four years of publishing blog posts, building a community, developing in
+the open, and giving talks, I've built up both the jank brand and enough rapport
+to be trusted with the Clojure name. One thing I've learned with jank is that
+successful open source projects are more of a people problem than a tech
+problem. This is even more the case now that people are completely automating
+the tech side of things with LLMs.
+
+# The migration path
+I have an [open ticket](https://github.com/jank-lang/jank/issues/1032)
+describing all of the steps required to complete this migration. It's going to
+affect everything from our code to our GitHub organization to our published
+packages, website, and social content platforms. In practical terms for jank
+users, this means:
+
+* The `jank` package will be called `clojurenative` for Ubuntu, Homebrew, Nix, AUR, etc.
+* The `jank` binary will be deprecated in favor of `cljn`
+* The `.jank` extension will be deprecated in favor of `.cljn`
+* The `:jank` reader conditional will be deprecated in favor of `:cljn`
+* The existing lein-jank, jank commons, and other packages will be published under a new
+  clojurenative organization
+
+Just as we have CLJS (JS), CLJR (CLR), and CLJD (Dart), we now have CLJN (Native). I
+will maintain support for the `jank` binary as a wrapper, `.jank` file
+extensions, and `:jank` reader conditionals for a while, to aid people in
+transitioning. Ultimately, these will be removed.
+
+# What this means for jank
+The jank project has more momentum and interest now than it has ever had. This
+name change brings us closer to Clojure, hopefully strengthens trust in the
+brand, and demonstrates that I mean for jank to be a top-notch Clojure dialect.
+
+Now, I need to undo 11 years of saying and typing jank, so please forgive me if
+I continue to mess this up for a while.
+
+**jank is dead. Long live ClojureNative!**
+
+# Try the ClojureNative mailing list
+I know, this post could've been an email. It actually was! Please consider
+subscribing to ClojureNative's mailing list. It's a great way to make sure you stay up
+to date with ClojureNative's releases, talks, workshops, and so on. It's very
+low traffic.
+
+<div style="margin: auto; text-align: center;">
+  <form method="post" target="blank_" action="https://listmonk.jank-lang.org/subscription/form" class="listmonk-form">
+    <div>
+      <input type="hidden" name="nonce" />
+      <p><input type="email" name="email" required placeholder="E-mail" /></p>
+      <p><input type="hidden" name="name" placeholder="Name (optional)" /></p>
+      <p><input id="a132c" type="hidden" name="l" value="a132cb7d-6dc0-450c-8789-41d4fd880548" /></p>
+      <p><button type="submit" class="subscribe-button">Subscribe</button></p>
+    </div>
+  </form>
+</div>
+
+# Would you like to join in?
+1. Join the community on [Slack](https://clojurians.net) or [Discord](https://discord.gg/7sSMfKDBU3)
+2. Join the design discussions or pick up a ticket on [GitHub](https://github.com/jank-lang/jank)
+3. Consider becoming a [Sponsor](https://github.com/sponsors/jeaye) <span class="icon mr-1" style="color: rgb(201, 97, 152);"> <i class="gg-heart"></i></span>
+4. **Hire me to work on ClojureNative!**
