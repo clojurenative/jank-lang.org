@@ -33,7 +33,8 @@ I've mentored four different developers along the way, growing their C++ and
 compiler hacking skills. One thing I've learned with jank is that successful
 open source projects are more of a people problem than a tech problem. This is
 even more the case now that people are completely automating the tech side of
-things with LLMs.
+things with LLMs. If you've worked on or with jank so far, you've been a part of
+this journey. Thank you!
 
 # The migration path
 I have an [open ticket](https://github.com/jank-lang/jank/issues/1032)
