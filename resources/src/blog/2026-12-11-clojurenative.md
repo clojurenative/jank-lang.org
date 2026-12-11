@@ -3,7 +3,6 @@ Date: Dec 11, 2026
 Author: Jeaye Wilkerson
 Author-Url: https://github.com/jeaye
 Description: We now have an official native Clojure dialect!
-Draft: true
 
 Hello everyone and happy holiday season! Today, I'm sharing some very exciting
 news that really warms me up and makes my tail wag.
@@ -58,7 +57,8 @@ transitioning. Ultimately, these will be removed.
 # The future of jank
 The jank project has more momentum and interest now than it has ever had. This
 name change brings us closer to Clojure, strengthens trust in the brand, and
-demonstrates that I mean for jank to be a top-notch Clojure dialect.
+demonstrates that I mean for jank to be a top-notch Clojure dialect. This is a
+great thing.
 
 Now, I need to undo 11 years of saying and typing jank, so please forgive me if
 I continue to mess this up for a while.
